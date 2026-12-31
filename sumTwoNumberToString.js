@@ -1,7 +1,5 @@
 function sumStr(a, b) {
-  const sum = a + b;
-  return `${sum}`;
+  const sum = Number(a) + Number(b);
+  return sum.toString();
 }
-console.log(sumStr(4, 9));
-
-console.log("fdskfj");
+console.log(sumStr(4, 5));
