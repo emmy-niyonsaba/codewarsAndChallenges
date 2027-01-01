@@ -1,5 +1,5 @@
 Boolean.prototype.toString = function () {
-  return `${this.valueOf()}`;
+  return this.valueOf() ? "true" : "false";
 };
 
 Number.prototype.toString = function () {
@@ -7,5 +7,5 @@ Number.prototype.toString = function () {
 };
 
 Array.prototype.toString = function () {
-  return this.map(String).join(",");
+  return `[${this.map((number) => number.toString()).join(",")}]`;
 };
