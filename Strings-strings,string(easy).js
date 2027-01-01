@@ -1,5 +1,11 @@
-const toString = (input) => {
-  return `${input}`;
+Boolean.prototype.toString = function () {
+  return `${this.valueOf()}`;
 };
 
-console.log(toString(true));
+Number.prototype.toString = function () {
+  return `${this.valueOf()}`;
+};
+
+Array.prototype.toString = function () {
+  return this.map(String).join(",");
+};
